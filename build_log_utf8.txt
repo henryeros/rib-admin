@@ -1,0 +1,158 @@
+﻿
+> my-app@0.1.0 build
+> next build
+
+Ôû▓ Next.js 16.1.6 (Turbopack)
+- Environments: .env.local
+
+  Creating an optimized production build ...
+node.exe : 
+At line:1 char:1
++ & "C:\Program 
+Files\nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo 
+...
++ ~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: (:String) [],    
+ RemoteException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+> Build error occurred
+Error: Turbopack build 
+failed with 1 errors:
+./app/account-upgrade-r
+equests/[id]/page.tsx:1
+04:8
+Next.js can't 
+recognize the exported 
+`generateStaticParams` 
+field in route. App 
+pages cannot use both 
+"use client" and 
+export function "genera
+teStaticParams()".
+[0m [90m 102 |[39m }
+ [90m 103 |[39m
+[31m[1m>[22m[39m[9
+0m 104 |[39m 
+[36mexport[39m 
+[36mfunction[39m 
+generateStaticParams() 
+{
+ [90m     |[39m      
+  [31m[1m^[22m[39m
+[31m[1m^[22m[39m[31
+m[1m^[22m[39m[31m[
+1m^[22m[39m[31m[1m^
+[22m[39m[31m[1m^[2
+2m[39m[31m[1m^[22m
+[39m[31m[1m^[22m[39
+m[31m[1m^[22m[39m[
+31m[1m^[22m[39m[31m
+[1m^[22m[39m[31m[1
+m^[22m[39m[31m[1m^
+[22m[39m[31m[1m^[22
+m[39m[31m[1m^[22m[
+39m[31m[1m^[22m[39m
+[31m[1m^[22m[39m[3
+1m[1m^[22m[39m[31m
+[1m^[22m[39m[31m[1m
+^[22m[39m[31m[1m^[
+22m[39m[31m[1m^[22m
+[39m[31m[1m^[22m[3
+9m[31m[1m^[22m[39m
+[31m[1m^[22m[39m[31
+m[1m^[22m[39m[31m[
+1m^[22m[39m[31m[1m^
+[22m[39m[31m[1m^[2
+2m[39m[31m[1m^[22m
+[39m[31m[1m^[22m[39
+m[31m[1m^[22m[39m[
+31m[1m^[22m[39m
+[31m[1m>[22m[39m[9
+0m 105 |[39m     
+[36mreturn[39m 
+[][33m;[39m
+ [90m     |[39m [31m
+[1m^[22m[39m[31m[1
+m^[22m[39m[31m[1m^
+[22m[39m[31m[1m^[22
+m[39m[31m[1m^[22m[
+39m[31m[1m^[22m[39m
+[31m[1m^[22m[39m[3
+1m[1m^[22m[39m[31m
+[1m^[22m[39m[31m[1m
+^[22m[39m[31m[1m^[
+22m[39m[31m[1m^[22m
+[39m[31m[1m^[22m[3
+9m[31m[1m^[22m[39m
+[31m[1m>[22m[39m[9
+0m 106 |[39m }
+ [90m     |[39m [31m
+[1m^[22m[39m[31m[1
+m^[22m[39m
+ [90m 107 |[39m
+ [90m 108 |[39m 
+[36mfunction[39m gene
+rateRequestId()[33m:[
+39m string {
+ [90m 109 |[39m     
+[36mreturn[39m [32m`
+${Date.now()}-${Math.ra
+ndom().toString(36).sub
+string(2, 10).toUpperCa
+se()}`[39m[33m;[39m
+[0m
+
+The exported 
+configuration object 
+in a source file needs 
+to have a very 
+specific format from 
+which some properties 
+can be statically 
+parsed at 
+compiled-time.
+
+Import traces:
+  Client Component 
+Browser:
+    ./app/account-upgra
+de-requests/[id]/page.t
+sx [Client Component 
+Browser]
+    ./app/account-upgra
+de-requests/[id]/page.t
+sx [Server Component]
+
+  Client Component SSR:
+    ./app/account-upgra
+de-requests/[id]/page.t
+sx [Client Component 
+SSR]
+    ./app/account-upgra
+de-requests/[id]/page.t
+sx [Server Component]
+
+https://nextjs.org/docs
+/app/api-reference/file
+-conventions/route-segm
+ent-config
+
+
+    at <unknown> (./app
+/account-upgrade-reques
+ts/[id]/page.tsx:104:8)
+    at <unknown> (https
+://nextjs.org/docs/app/
+api-reference/file-conv
+entions/route-segment-c
+onfig)
